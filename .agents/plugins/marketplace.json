@@ -1,0 +1,19 @@
+{
+  "name": "oiioii-sg-remote",
+  "interface": {
+    "displayName": "OiiOii SG Remote"
+  },
+  "plugins": [
+    {
+      "name": "oiioii-remote",
+      "source": {
+        "source": "local",
+        "path": "./plugins/oiioii-remote"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "oiioii": {
+      "url": "https://api.oiioii.ai/mcp/oiioii/connector",
+      "scopes": [
+        "mcp:billing.read",
+        "mcp:tools"
+      ]
+    }
+  }
+}

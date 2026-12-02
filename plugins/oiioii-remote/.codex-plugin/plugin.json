@@ -1,0 +1,34 @@
+{
+  "name": "oiioii-remote",
+  "version": "0.1.27",
+  "description": "Connect OiiOii over remote MCP to discover models, estimate generation costs, create images and videos, and retrieve results.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "OiiOii",
+    "shortDescription": "Create images and videos",
+    "longDescription": "Connect your OiiOii account through website OAuth. Discover available models, check points, estimate generation costs, choose a workspace, and create images or videos after approving the estimate. Track asynchronous tasks and retrieve media results. OiiOii runs through a remote HTTPS MCP service.",
+    "developerName": "OiiOii",
+    "category": "Creativity",
+    "websiteURL": "https://www.oiioii.ai",
+    "composerIcon": "./assets/composer-icon.png",
+    "logo": "./assets/brand-logo.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logoDark": "./assets/brand-logo-dark.png",
+    "defaultPrompt": [
+      "Show my OiiOii models and points, then estimate an image generation.",
+      "Help me generate an image with OiiOii after I approve the estimate.",
+      "Help me generate a short video with OiiOii after I approve the estimate."
+    ],
+    "supportURL": "https://www.oiioii.ai/faq",
+    "privacyPolicyURL": "https://www.oiioii.ai/auth-policy",
+    "termsOfServiceURL": "https://www.oiioii.ai/auth-terms",
+    "capabilities": [
+      "Discover image and video models",
+      "Check points and estimate costs",
+      "Manage OiiOii workspaces",
+      "Generate images and videos",
+      "Track generation tasks"
+    ]
+  }
+}
