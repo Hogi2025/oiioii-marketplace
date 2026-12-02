@@ -16,4 +16,4 @@ codex plugin marketplace upgrade oiioii-sg-remote
 codex plugin add oiioii-remote@oiioii-sg-remote
 ```
 
-如果曾用 TOS 安装包注册同名的本地 marketplace，可以先在 Codex 插件管理中移除旧 marketplace 来源，再运行上面的安装命令。
+如果从 TOS 安装过这款插件并遇到同名来源冲突，先执行 `codex plugin marketplace remove oiioii-sg-remote`，再运行上面的安装命令。
