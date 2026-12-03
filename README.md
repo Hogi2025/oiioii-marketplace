@@ -1,6 +1,8 @@
-# OiiOii Codex Marketplace
+# mcp-remote-sg
 
-在 Codex 安装 OiiOii 远程 MCP 插件后，用自己的 OiiOii 账号完成授权。
+OiiOii 新加坡（SG）远程 MCP 的 Codex 插件目录。安装后，用自己的 OiiOii 账号完成授权。
+
+## 安装
 
 ```sh
 codex plugin marketplace add https://github.com/Hogi2025/oiioii-marketplace.git --ref main
@@ -22,7 +24,7 @@ codex plugin add oiioii-remote@oiioii-sg-remote
 
 If the browser shows “Invalid authorization request”, start a new Codex task with the marketplace plugin installed and start OiiOii sign-in from Codex's MCP settings. With the native plugin, Codex discovers the OAuth resource and sends it once.
 
-If you connect through `mcp-remote`, pass the following argument.
+For a client that uses an stdio bridge, name the connection `mcp-remote-sg` and run the official `mcp-remote` npm package. If the client omits the resource, pass this argument to the bridge.
 
 ```text
 --resource https://api.oiioii.ai/mcp/oiioii/connector

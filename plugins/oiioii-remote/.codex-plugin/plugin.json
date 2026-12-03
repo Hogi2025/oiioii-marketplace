@@ -1,7 +1,7 @@
 {
   "name": "oiioii-remote",
   "version": "0.1.27",
-  "description": "Connect OiiOii over remote MCP to discover models, estimate generation costs, create images and videos, and retrieve results.",
+  "description": "Connect to the OiiOii SG remote MCP service to discover models, estimate generation costs, create images and videos, and retrieve results.",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
