@@ -20,9 +20,9 @@ codex plugin add oiioii-remote@oiioii-sg-remote
 
 ## OAuth troubleshooting
 
-If the browser shows “Invalid authorization request”, start a new Codex task with the marketplace plugin installed and start OiiOii sign-in from Codex's MCP settings. The native plugin discovers the OAuth resource and sends it once.
+If the browser shows “Invalid authorization request”, start a new Codex task with the marketplace plugin installed and start OiiOii sign-in from Codex's MCP settings. With the native plugin, Codex discovers the OAuth resource and sends it once.
 
-If you connect through `mcp-remote`, pass the resource explicitly in its arguments:
+If you connect through `mcp-remote`, pass the following argument.
 
 ```text
 --resource https://api.oiioii.ai/mcp/oiioii/connector
